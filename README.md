@@ -1,60 +1,162 @@
-# Multi-Agent Financial Intelligence Platform
+# 💹 Multi-Agent Financial Intelligence Platform
 
-A professional, interactive Streamlit application for company analysis, market signal monitoring, portfolio watchlists, saved portfolios, alert rules, and AI-style reporting.
+<p align="center">
 
-![Dashboard Preview](landing_page.html)
+<img src="assets/demo.gif" alt="Application Demo" width="100%">
 
-## Features
-- Analyze companies by ticker, company name, and sector
-- Generate bullish/cautious signal summaries
-- Compare multiple companies visually
-- Track a personal watchlist
-- Save named portfolios of tickers
-- Create simple alert rules
-- Generate AI-style summary reports
-- Use built-in demo market data or optional Alpha Vantage-style API integration
+</p>
 
-## Project Structure
-- app.py - main Streamlit dashboard
-- financial_platform/agents.py - core analysis engine
-- financial_platform/market_data.py - market profile data provider
-- financial_platform/news.py - simple news sentiment service
-- financial_platform/portfolio.py - portfolio persistence helpers
-- financial_platform/reporting.py - report generation logic
-- tests/ - automated tests
+<p align="center">
 
-## Installation
-```bash
-python -m pip install -r requirements.txt
-```
+<img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white">
 
-## Run locally
-```bash
-python -m streamlit run app.py
-```
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
 
-If the `streamlit` command is not recognized on Windows, use the module form above. It works reliably with the project environment.
+<img src="https://img.shields.io/badge/AI-Multi--Agent-blue?style=for-the-badge">
 
-## Optional API setup
-Set an environment variable for Alpha Vantage-style integration:
-```bash
-set ALPHA_VANTAGE_API_KEY=your_api_key
-```
+<img src="https://img.shields.io/badge/License-MIT-success?style=for-the-badge">
 
-## Testing
-```bash
-python -m pytest -q
-```
+</p>
 
-## Deployment ideas
-- Deploy to Streamlit Community Cloud
-- Deploy to Railway, Render, or Hugging Face Spaces
-- Connect a real financial API for live market data
+<p align="center">
 
-## Additional project materials
-- [github_upload_checklist.md](github_upload_checklist.md)
-- [pitch_summary.md](pitch_summary.md)
-- [demo_script.md](demo_script.md)
-- [deployment_steps.md](deployment_steps.md)
-- [architecture_diagram.md](architecture_diagram.md)
-- [youtube_demo_script.md](youtube_demo_script.md)
+An AI-powered financial analytics platform featuring multi-agent intelligence,
+portfolio management, market monitoring, sentiment analysis, and AI-generated reports.
+
+</p>
+
+---
+
+## 📌 Overview
+
+The **Multi-Agent Financial Intelligence Platform** is an AI-powered financial analytics application built with **Streamlit** and a modular multi-agent architecture.
+
+The platform combines market intelligence, company analysis, portfolio management, sentiment analysis, and AI-generated reporting into a single interactive dashboard.
+
+Designed for analysts, investors, and learners, it demonstrates how specialized AI agents can collaborate to produce structured financial insights.
+
+---
+
+# 🚀 Features
+
+- 📈 Company Analysis
+- 📊 Financial KPI Dashboard
+- 🤖 Multi-Agent Financial Intelligence
+- 📰 News Sentiment Analysis
+- ⭐ Portfolio Management
+- 🔔 Alert Rules
+- 📑 AI Report Generation
+- 📉 Market Signal Monitoring
+- 📂 Saved Portfolios
+- 🌐 Optional Financial API Integration
+
+---
+
+# 🖥 Dashboard
+
+<p align="center">
+
+<img src="assets/dashboard.png" width="95%">
+
+</p>
+
+---
+
+# 🎬 Demo
+
+<p align="center">
+
+<img src="assets/demo.gif" width="95%">
+
+</p>
+
+---
+
+# 🏗 System Architecture
+
+<p align="center">
+
+<img src="assets/architecture.png" width="90%">
+
+</p>
+
+---
+
+# ⚙ Technology Stack
+
+| Category | Technologies |
+|-----------|--------------|
+| Language | Python |
+| Framework | Streamlit |
+| AI | Multi-Agent Architecture |
+| Data | Pandas |
+| Visualization | Plotly |
+| API | Alpha Vantage (Optional) |
+| Testing | PyTest |
+| Version Control | Git & GitHub |
+
+---
+
+# 📁 Project Structure
+
+```text
+Multi-Agent-Financial-Intelligence-Platform
+│
+├── assets/
+│   ├── dashboard.png
+│   ├── demo.gif
+│   └── architecture.png
+│
+├── financial_platform/
+│   ├── agents.py
+│   ├── market_data.py
+│   ├── news.py
+│   ├── portfolio.py
+│   └── reporting.py
+│
+├── tests/
+│
+├── app.py
+├── requirements.txt
+└── README.md
+
+
+
+
+Installation
+
+git clone https://github.com/deep121-bit/multi-agent-financial-intelligence-platform.git
+
+cd multi-agent-financial-intelligence-platform
+
+python -m venv .venv
+
+.venv\Scripts\activate
+
+pip install -r requirements.txt
+
+
+
+"""Run
+python -m streamlit run app.py"""
+
+
+
+
+👨‍💻 Author
+
+Deepak Maurya
+
+Data Analyst | AI Engineer | Generative AI Developer
+
+GitHub
+
+https://github.com/deep121-bit
+
+LinkedIn
+
+https://www.linkedin.com/in/deepak-maurya-522a34384/
+
+Email
+
+deepmaurya302@gmail.com
