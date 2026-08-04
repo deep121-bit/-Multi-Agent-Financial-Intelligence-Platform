@@ -1,0 +1,24 @@
+Multi-Agent Financial Intelligence Platform/
+├── app.py
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── landing_page.html
+├── github_upload_checklist.md
+├── pitch_summary.md
+├── demo_script.md
+├── deployment_steps.md
+├── architecture_diagram.md
+├── youtube_demo_script.md
+├── financial_platform/
+│   ├── __init__.py
+│   ├── agents.py
+│   ├── market_data.py
+│   ├── news.py
+│   ├── portfolio.py
+│   ├── reporting.py
+└── tests/
+    ├── test_agents.py
+    ├── test_market_data.py
+    ├── test_news_and_watchlist.py
+    └── test_portfolio_and_reports.py
